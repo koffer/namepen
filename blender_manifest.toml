@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+
+id = "namepen"
+version = "1.0.0"
+name = "Namepen"
+tagline = "Generate 3D-printable pen name sleeves with custom text"
+maintainer = "Your Name"
+type = "add-on"
+
+blender_version_min = "5.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
